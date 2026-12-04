@@ -1,0 +1,31 @@
+AllCops:
+  TargetRubyVersion: 3.2
+  NewCops: enable
+  SuggestExtensions: false
+
+Style/StringLiterals:
+  EnforcedStyle: double_quotes
+
+Style/Documentation:
+  Enabled: false
+
+Naming/FileName:
+  Exclude:
+    - lib/compressor-app.rb
+
+# The client is one class on purpose, and tests read better long.
+Metrics:
+  Enabled: false
+
+Style/StringLiteralsInInterpolation:
+  EnforcedStyle: double_quotes
+
+Lint/StructNewOverride:
+  Exclude:
+    - test/**/*
+
+Layout/LineLength:
+  Max: 130
+  Exclude:
+    - test/**/*
+
