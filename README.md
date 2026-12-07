@@ -129,7 +129,7 @@ Or let the API call you when it is done:
 client.upload("movie.mov", webhook: { url: "https://example.com/compressor/webhook" })
 ```
 
-Verify every delivery with the webhook signing secret of your account, shown on the [API Keys](https://app.compressor.app/api/keys) page. Pass the raw request body, exactly as received:
+Verify every delivery with the webhook signing secret of your account, shown on the [Webhooks](https://app.compressor.app/api/webhooks) page. Pass the raw request body, exactly as received:
 
 ```ruby
 job = Compressor::Webhooks.verify(
