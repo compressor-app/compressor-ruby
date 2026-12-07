@@ -45,3 +45,7 @@ jobs:
           bundler-cache: true
       # No token: RubyGems trusts this workflow (trusted publishing).
       - uses: rubygems/release-gem@v1
+        with:
+          # The ID of the RubyGems.org account that owns the gem (the repository variable
+          # RUBYGEMS_OWNER). RubyGems asks for it only for the very first push of a gem.
+          owner: ${{ vars.RUBYGEMS_OWNER }}
