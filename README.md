@@ -10,7 +10,7 @@ Compress, convert and resize images, video, audio, documents and other files.
 - A [Rails integration](#rails) for Active Storage attachments, Active Job and webhooks, loaded only inside a Rails application
 - A [fake](#testing) for your tests
 
-[Documentation](https://compressor.app/docs/api/getting-started) · [SDK guide](https://compressor.app/docs/api/sdks) · [Rails guide](https://compressor.app/docs/api/integrations/rails) · [API keys](https://app.compressor.app) · [Help](https://compressor.app/help)
+[Overview and recipes](https://compressor.app/integrations/ruby) · [Documentation](https://compressor.app/docs/api/getting-started) · [SDK guide](https://compressor.app/docs/api/sdks) · [Rails guide](https://compressor.app/docs/api/integrations/rails) · [API keys](https://app.compressor.app) · [Help](https://compressor.app/help)
 
 ## Install
 
