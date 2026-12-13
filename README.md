@@ -2,6 +2,8 @@
 
 [![Gem](https://img.shields.io/gem/v/compressor-app.svg)](https://rubygems.org/gems/compressor-app) [![CI](https://github.com/compressor-app/compressor-ruby/actions/workflows/ci.yml/badge.svg)](https://github.com/compressor-app/compressor-ruby/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
+> **Try Compressor free.** Every account starts with 200 MB of compression and full API access. No credit card needed. [Create a free account](https://app.compressor.app/signup?utm_source=github&utm_medium=readme&utm_campaign=compressor-ruby)
+
 The official Ruby library for the [Compressor API](https://compressor.app/docs/api/getting-started).
 Compress, convert and resize images, video, audio, documents and other files.
 
@@ -149,7 +151,7 @@ account = client.account.get
 account.id               # the account of the key
 account.key_name         # and key_prefix
 account.max_file_size    # bytes, or nil for the default
-account.quota.remaining  # bytes of input left this month; quota is nil when billed by usage
+account.quota.remaining  # bytes of input left; quota is nil when billed by usage
 account.quota.resets_at  # a Time
 ```
 
